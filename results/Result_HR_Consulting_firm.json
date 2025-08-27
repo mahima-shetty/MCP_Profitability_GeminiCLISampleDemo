@@ -1,0 +1,10 @@
+{
+  "client": "HR_Consulting_firm",
+  "infra_cost": 6000.0,
+  "tech_support_hours": 60.0,
+  "cloud_bills": 2500.0,
+  "revenue": 10000.0,
+  "profit_margin": -15.0,
+  "status": "Loss",
+  "recommendation": "Based on the data provided, here is a CFO-style recommendation:\n\n**Subject: Urgent Profitability Review for Client: HR_Consulting_firm**\n\nThis client is currently unprofitable, with a **-15% profit margin** and a net loss of $1,500 on $10,000 in revenue. The current cost structure is unsustainable.\n\n**Key Issues:**\n\n1.  **Excessive Infrastructure Costs:** Combined Infrastructure and Cloud bills total $8,500, consuming a staggering **85% of total revenue**.\n2.  **High Support Overhead:** At 60 hours, tech support represents a significant operational drain. Assuming an internal cost of $50/hour, this translates to $3,000, or **30% of revenue**.\n\n**Recommendations:**\n\n1.  **Immediate Infrastructure Audit:** We must conduct a deep dive into the $8,500 infrastructure and cloud spending. The goal is to identify immediate cost-saving opportunities by eliminating waste, optimizing resource allocation, and exploring more cost-effective solutions. A 30% reduction ($2,550) should be the minimum target.\n2.  **Renegotiate Contract & Pricing:** The current pricing is not aligned with the resources consumed. We must present the client with a revised pricing model that accurately reflects the cost to serve, aiming for a minimum 15-20% profit margin.\n3.  **Review Support Service Levels:** The 60 hours of support should be analyzed. If this is outside the scope of the contract, it should be billed for separately. If it is within scope, the scope needs to be redefined in the contract renegotiation.\n4.  **Client Viability Assessment:** If the client is unwilling to agree to new terms that ensure profitability, we should consider a strategic exit from the relationship to reallocate our resources to more profitable engagements."
+}
